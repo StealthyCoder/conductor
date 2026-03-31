@@ -2,10 +2,10 @@
 #
 # SPDX-License-Identifier: BSD-3-Clause
 
-FROM ubuntu:22.04
+FROM python:3.14.3-slim-trixie
 
 RUN apt-get update -q=2 && \
-    apt-get install -q=2 --no-install-recommends python3-pip gunicorn git curl jq
+    apt-get install -q=2 --no-install-recommends git curl jq
 
 COPY requirements.txt /tmp/
 RUN pip3 install -r /tmp/requirements.txt

@@ -11,6 +11,7 @@ django-celery-results
 django-polymorphic
 django-sortedm2m
 GitPython
+gunicorn
 psycopg2-binary
 pytz
 PyYAML

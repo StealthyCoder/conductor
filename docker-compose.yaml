@@ -27,7 +27,7 @@ services:
 
   web:
     <<: *common_config
-    command: /usr/bin/gunicorn conductor.wsgi --log-level ${LOGLEVEL} --bind 0.0.0.0:8000
+    command: /usr/local/bin/gunicorn conductor.wsgi --log-level ${LOGLEVEL} --bind 0.0.0.0:8000
     ports:
       - '9000:8000'
     depends_on:
